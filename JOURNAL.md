@@ -356,7 +356,7 @@ Time spent: 30min
 
 I added walls to the side of the enclosure. For that I designed slots for SD Card, Sensors and USB-C, Buttons, Displays and Mounting to the PCB.
 
-![Cover](images/Progress/Front_Cover.png)
+![Cover](images/Progress/Front-Cover.png)
 
 Time spent: 1h
 
