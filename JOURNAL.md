@@ -352,8 +352,6 @@ I started with the front cover of the main housing. Iwanted to design it nice so
 
 Time spent: 30min
 
-
-
 ## November 19, 2026
 
 I added walls to the side of the enclosure. For that I designed slots for SD Card, Sensors and USB-C, Buttons, Displays and Mounting to the PCB.
@@ -373,7 +371,6 @@ Time spent: 3h
 ## November 27, 2026
 
 I added teardrops and Copper GND planes to the Front and Back Copper Plane of the PCB. These are things which are not neccessary but I heard those are good design practises. I stitched Vias and exported the final gerbers. because the changes are so small. The cart and the rest of the images dont change much. I wrote the Journal for the last sessions.
-
 
 ![filled_zones](images/Progress/filled_zones.jpeg)
 
