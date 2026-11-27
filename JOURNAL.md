@@ -342,3 +342,40 @@ I checked my schemaitc, checked my routing, checked my BOM checked my journal, m
 
 Time spent: 30m
 
+## November 18, 2026
+
+I originally planned not to really build a case for this project or at least not to focus on that in the first place. Due to a longer review time I decided to do the housing in the time I'm not able to program my board.
+
+I started with the front cover of the main housing. Iwanted to design it nice so I decided to design Apple Corners with squircles because I watche a Youtube Video about those design choices. [Apple Corner Measurements](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRRZXdlO05YG21AnN_aF2f_f9Z7Q6n5NM4jeEUeHe7LnGJeB0dEXu0jM&s=10) . [Video about squircles](https://www.youtube.com/watch?v=wLIgrGAIRsE) .
+
+![apple corner](images/Progress/apple_corner.jpeg)
+
+Time spent: 30min
+
+
+
+## November 19, 2026
+
+I added walls to the side of the enclosure. For that I designed slots for SD Card, Sensors and USB-C, Buttons, Displays and Mounting to the PCB.
+
+![Cover](images/Progress/Front_Cover.png)
+
+Time spent: 1h
+
+## November 20, 2026
+
+Before I went on a school excursion I designed the rest of the housing. I desined the acrylic back plate and all the holes necessary for buttons, switches, mounting and holes and the fan. I finished the housing.
+
+![acrylic](images/Progress/acrylic.png)
+
+Time spent: 3h
+
+## November 27, 2026
+
+I added teardrops and Copper GND planes to the Front and Back Copper Plane of the PCB. These are things which are not neccessary but I heard those are good design practises. I stitched Vias and exported the final gerbers. because the changes are so small. The cart and the rest of the images dont change much. I wrote the Journal for the last sessions.
+
+
+![filled_zones](images/Progress/filled_zones.jpeg)
+
+Time spent: 3h
+
