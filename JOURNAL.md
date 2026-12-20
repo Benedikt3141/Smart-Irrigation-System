@@ -5,6 +5,7 @@ Description: "A monitoring and control unit of a smart irrigation system with so
 Created On: "13/04/2026"
 Total hours: ~ 175h (my mum says thier actually *much more*...)
 ---
+
 # Journal
 
 ## April 13, 2026
@@ -373,9 +374,7 @@ I added teardrops and Copper GND planes to the Front and Back Copper Plane of th
 
 ![filled_zones](images/Progress/filled_zones.jpeg)
 
-
 Time spent: 3h
-
 
 ## December 15, 2026 "Please read my message!"
 
@@ -389,8 +388,7 @@ I got review from Rudy and I was really disappointed: He wrote:
 - Source parts from a cheaper provider, adafruit and amazon are overpriced in most cases.
 - Your journal entries claim a lot of time but have minimal image proof to back it up. Try to be more detailed with progress images
 
-
-I wrote him back but he didnot answer until today and now he is out of office until January. So I write my reply here: 
+I wrote him back but he didnot answer until today and now he is out of office until January. So I write my reply here:
 
 Hey Admins,
 Thank you Rudy for your review of my project (GitHub/Fabricate)and sorry for the late reply. I had a lot going on at school. To be honest, your reply hit me kind of hard. That’s also one of the reasons why it took me so long to get back to you.
@@ -424,3 +422,8 @@ If you would like to verify my progress, please check out my Github commit tree 
 
 Best regards,
 Benedikt Bonerz
+
+![image](images/Progress/image.png)
+
+Time spent: 1h
+
