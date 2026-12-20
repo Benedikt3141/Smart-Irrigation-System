@@ -5,7 +5,6 @@ Description: "A monitoring and control unit of a smart irrigation system with so
 Created On: "13/04/2026"
 Total hours: ~ 175h (my mum says thier actually *much more*...)
 ---
-
 # Journal
 
 ## April 13, 2026
@@ -374,5 +373,54 @@ I added teardrops and Copper GND planes to the Front and Back Copper Plane of th
 
 ![filled_zones](images/Progress/filled_zones.jpeg)
 
+
 Time spent: 3h
 
+
+## December 15, 2026 "Please read my message!"
+
+I got review from Rudy and I was really disappointed: He wrote:
+
+> @benedikt314159, @Rudy sent your project back for changes:
+> Hey cool project but you need to make a few changes before this can get approved:
+
+- Your project cost overall is very inflated and needs to come down as this is a tier 3 project currently.
+- We don't have infinite money so please get the moq needed. You don't need 5 assembled PCBs
+- Source parts from a cheaper provider, adafruit and amazon are overpriced in most cases.
+- Your journal entries claim a lot of time but have minimal image proof to back it up. Try to be more detailed with progress images
+
+
+I wrote him back but he didnot answer until today and now he is out of office until January. So I write my reply here: 
+
+Hey Admins,
+Thank you Rudy for your review of my project (GitHub/Fabricate)and sorry for the late reply. I had a lot going on at school. To be honest, your reply hit me kind of hard. That’s also one of the reasons why it took me so long to get back to you.
+
+I got the impression that you have some doubts about the time I documented. What might not be immediately apparent is that I went through several iterations of the PCB. For some context, before starting this project I had absolutely no experience with PCB design. I wasn’t even familiar with interfaces like the 8-bit parallel bus that I originally wanted to use for display communication and so on. I went from having absolutely no experience with concepts like ground planes, decoupling capacitors, high-speed signal routing, and return currents to designing a complex PCB with nearly 100 components, combining sensitive analog circuitry, digital communication interfaces, and power management on a single board. For my initial prototype I used my breadboard components like a 2.4"tft lcd shield for an arduino uno, moisture sensors I had at hand and a handful of I2C sensors lying around. I wired everything up on a breadboard and tested my concept. It worked, so I decided to turn my concept into a PCB.
+
+Like I said, I had absolutely no clue where to start. I hadn’t even downloaded any PCB design software.
+You can read a lot about this in my journal, but if I understood you correctly, you seem to have some concerns about my logged hours. I can assure you that I did not overestimate the time I spent on this project. If anything, I underestimated it because I rarely included the time I spent studying PCB design guidelines or watching tutorials to learn basic electronics principles.
+
+It took several iterations to get to where I am today. Here’s a very rough overview of what I did:
+
+- I started with all components on one side of the board, but the PCB ended up being too large.
+- I moved some components to the back of the board.
+- I realized that manufacturing it would be far too expensive.
+- I split the design into two stacked 4-layer PCBs.
+- I realized that this was still too expensive.
+- I redesigned both boards as 2-layer PCBs.
+- I shipped the project and received $180 to purchase the PCBs. Unfortunately, that wasn’t enough, so I had to spend an additional $60 out of my own pocket on shipping and taxes.
+- The boards didn’t work as intended, so I had to add jumper wires.
+- Some of those jumper wires had loose connections, and several features still didn’t work.
+- I decided to design another generation of PCBs and put everything back onto a single board, replacing modules with individual components to reduce costs and save space.
+- I went through numerous iterations of this latest generation. I changed the mounting method and display size several times, switched the display interface, and repeatedly adjusted the component placement. I also had to rearrange different sections of the board to reduce electromagnetic interference and electrical noise.
+
+All in all, I have applied as many PCB design best practices as possible. I have clearly separated analog and digital sections with a shared ground plane, and I’ve placed the buck-boost converter as far away from the analog section as possible, just to name a few examples.
+
+Considering all of this, I genuinely believe that my project deserves Tier 1!
+
+Regarding the pricing: You mentioned that I should consider sourcing my components from cheaper suppliers than Adafruit or Amazon. However, I couldn’t find the specific parts I needed for this project on AliExpress or from other low-cost suppliers. Adafruit was the only supplier I could find that offered this particular display along with the necessary datasheet. Reliable datasheets are incredibly important for this project. Without them, I would risk wasting money on incompatible components. As for Amazon, I’m aware that Noctua fans are generally more expensive than cheaper alternatives available on AliExpress. However, please consider that I specifically chose these fans because of their features, warranty, and available CAD files. Noctua sells its products through several retailers, and the prices don’t vary much between them. Since my dad has Amazon Prime, I would at least be able to save on shipping costs. I’ve also done everything I reasonably can to reduce the manufacturing cost of the PCB itself. I’ve always taken cost into consideration when selecting components for my PCB. You could ask me about any component on my board, and I could explain its purpose and exactly why I chose that particular part.
+
+If you would like to verify my progress, please check out my Github commit tree or contribution graph. I started this project in April this year and began tracking my progress with Git in June. There were several weeks, and even the entire month of September, when I had so much schoolwork that I barely had any time to work on this project. Despite that, I managed to spend around 185 hours on this project. That’s the equivalent of roughly 7.7 full days of continuous work! Thank you for taking the time to read all of this. I’m really proud of what I’ve accomplished with this project, especially considering how little I knew when I started. That’s also why I was so disappointed when I felt that the effort I put into this project wasn’t fully recognized. I would really appreciate it if you could reconsider your assessment of this project. If you have any further questions about my design decisions, component choices, or logged hours, I’d be more than happy to answer them.
+
+Best regards,
+Benedikt Bonerz
